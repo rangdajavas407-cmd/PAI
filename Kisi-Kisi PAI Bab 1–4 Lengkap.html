@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kisi-Kisi PAI Bab 1–4 — Arab, Latin &amp; Arti</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&amp;family=Fraunces:wght@600;800&amp;family=Plus+Jakarta+Sans:wght@400;500;700&amp;display=swap">
+<style>
+:root{--bg:#f7f2e7;--card:#fffdf8;--ink:#1d2b26;--muted:#5d6b64;--em:#0f5a46;--em2:#0b3d30;--gold:#b8892b;--goldsoft:#f6e9c8;--line:#e6dcc3;--soft:#e8f2ec;--rose:#fbebe6;--rosel:#c0583a;
+--ar:#0b3d30;
+padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);box-sizing:border-box}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1a16;--card:#13241e;--ink:#eee8d6;--muted:#a3b3aa;--em:#4fc29c;--em2:#0a1512;--gold:#e0b657;--goldsoft:#2c2616;--line:#24392f;--soft:#163227;--rose:#2f1d17;--rosel:#f09a7d;--ar:#f4e7bd}}
+:root[data-theme="dark"]{--bg:#0d1a16;--card:#13241e;--ink:#eee8d6;--muted:#a3b3aa;--em:#4fc29c;--em2:#0a1512;--gold:#e0b657;--goldsoft:#2c2616;--line:#24392f;--soft:#163227;--rose:#2f1d17;--rosel:#f09a7d;--ar:#f4e7bd}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "Plus Jakarta Sans",system-ui,sans-serif;background-image:radial-gradient(circle at 1px 1px,var(--line) 1px,transparent 0);background-size:26px 26px}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.2;margin:0}
+/* ===== INTRO ===== */
+#intro{position:fixed;inset:0;z-index:100;display:grid;place-items:center;text-align:center;background:radial-gradient(circle at 50% 40%,#146b54,#07271f 70%);color:#f6e9c8;animation:out .9s ease 4.6s forwards}
+@keyframes out{to{opacity:0;visibility:hidden;transform:scale(1.08)}}
+#intro .star{width:min(60vw,260px);height:auto;animation:spin 14s linear infinite}
+#intro .star path{fill:none;stroke:#e0b657;stroke-width:1.6;stroke-dasharray:420;stroke-dashoffset:420;animation:draw 2.6s ease forwards}
+#intro .star path:nth-child(2){animation-delay:.4s;stroke:#f6e9c8}
+#intro .star circle{fill:none;stroke:#e0b657;stroke-width:1;opacity:0;animation:fade 1s ease 2s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}@keyframes spin{to{transform:rotate(360deg)}}@keyframes fade{to{opacity:.8}}
+#intro .stack{position:absolute;inset:0;display:grid;place-content:center;gap:6px;padding:20px}
+#intro .bis{font:700 clamp(2rem,8vw,3.4rem)/1.6 Amiri,serif;direction:rtl;opacity:0;transform:translateY(18px);animation:rise 1.2s ease 1.6s forwards;text-shadow:0 0 24px #e0b65755}
+#intro .t{letter-spacing:.35em;text-transform:uppercase;font-size:.72rem;opacity:0;animation:rise 1s ease 2.6s forwards}
+#intro .ttl{font:800 clamp(1.4rem,5vw,2rem) Fraunces,serif;opacity:0;animation:rise 1s ease 3s forwards}
+#intro .bar{width:140px;height:3px;border-radius:9px;background:#ffffff22;margin:12px auto 0;overflow:hidden;opacity:0;animation:fade 1s ease 3s forwards}
+#intro .bar i{display:block;height:100%;width:0;background:#e0b657;animation:load 1.5s ease 3.1s forwards}
+@keyframes load{to{width:100%}}@keyframes rise{to{opacity:1;transform:none}}
+#intro .skip{position:absolute;right:16px;top:calc(14px + env(safe-area-inset-top,0px));background:#ffffff1a;color:#f6e9c8;border:1px solid #ffffff44;border-radius:99px;padding:6px 14px;font:600 .8rem inherit;cursor:pointer}
+/* ===== HERO ===== */
+header{background:linear-gradient(160deg,var(--em),var(--em2));color:#f6e9c8;padding:60px 20px 70px;position:relative;overflow:hidden;text-align:center}
+header:before{content:"";position:absolute;width:520px;height:520px;right:-160px;top:-180px;border:2px solid #e0b65744;transform:rotate(22deg);box-shadow:0 0 0 40px #e0b65711,0 0 0 90px #e0b6570a}
+.hero{position:relative;max-width:900px;margin:auto;animation:rise2 1s ease 4.4s both}
+@keyframes rise2{from{opacity:0;transform:translateY(20px)}}
+.hero .ar{font:700 2.2rem Amiri,serif;margin-bottom:6px}
+.hero h1{font-size:clamp(2rem,6vw,3.4rem);color:#fff}
+.hero p{max-width:620px;margin:14px auto 0;color:#d9e8df}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:20px}
+.chip{background:#ffffff18;border:1px solid #e0b65766;padding:5px 13px;border-radius:99px;font-size:.82rem}
+/* ===== NAV ===== */
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--card) 90%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:10px 12px;display:flex;gap:6px;overflow-x:auto;justify-content:center}
+nav a{white-space:nowrap;text-decoration:none;color:var(--em);font-weight:700;font-size:.9rem;padding:7px 14px;border-radius:99px}
+nav a:hover{background:var(--soft)}
+main{max-width:920px;margin:auto;padding:26px 14px 70px}
+/* ===== CHAPTER ===== */
+.chapter{margin-bottom:46px}
+.chead{background:linear-gradient(135deg,var(--em),var(--em2));color:#f6e9c8;border-radius:22px;padding:26px 24px;display:flex;gap:18px;align-items:center;box-shadow:0 12px 30px #0b3d3033}
+.big{font:800 3.6rem Fraunces,serif;color:#e0b657;line-height:1}
+.chead small{letter-spacing:.2em;text-transform:uppercase;font-size:.7rem;opacity:.8}
+.chead h2{font-size:clamp(1.2rem,3.6vw,1.7rem);color:#fff;margin-top:3px}
+h3{color:var(--em);font-size:1.3rem;margin:34px 0 10px;display:flex;align-items:center;gap:10px}
+h3:before{content:"✦";color:var(--gold)}
+h4{margin:20px 0 6px;font-size:1.02rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;margin:14px 0;box-shadow:0 4px 16px #0b3d3010}
+.reveal{opacity:0;transform:translateY(22px);transition:.7s ease}.reveal.in{opacity:1;transform:none}
+p{margin:8px 0}ul,ol{padding-left:22px;margin:8px 0}li{margin:5px 0}
+/* ayat */
+.ayat{background:linear-gradient(180deg,var(--soft),var(--card));border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:16px;padding:18px 18px 14px;margin:14px 0}
+.lbl{display:inline-block;background:var(--em);color:#fff;font-size:.74rem;font-weight:700;padding:3px 11px;border-radius:99px;letter-spacing:.04em}
+.ar{font-family:Amiri,"Noto Naskh Arabic",serif;direction:rtl;text-align:right;font-size:clamp(1.5rem,5vw,2rem);line-height:2.2;color:var(--ar);margin:10px 0 4px}
+.lt{font-style:italic;color:var(--em);font-size:.95rem;border-left:3px solid var(--gold);padding-left:11px;margin:8px 0}
+.id{margin:8px 0 2px}.id b{color:var(--gold)}
+.note,.tip,.warn{border-radius:12px;padding:12px 15px;margin:14px 0;font-size:.95rem}
+.note{background:var(--goldsoft);border-left:4px solid var(--gold)}.tip{background:var(--soft);border-left:4px solid var(--em)}.warn{background:var(--rose);border-left:4px solid var(--rosel)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.mini{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;transition:.25s}.mini:hover{transform:translateY(-4px);box-shadow:0 10px 22px #0b3d3022}
+.mini .ar{font-size:1.7rem;text-align:center;margin:0}.mini h5{margin:4px 0 0;font-size:1.05rem;text-align:center;color:var(--em)}.mini .sub{text-align:center;color:var(--muted);font-size:.85rem;margin:0 0 8px}
+.tbl{overflow-x:auto;margin:12px 0}table{border-collapse:collapse;width:100%;min-width:560px;font-size:.92rem}
+th{background:var(--em);color:#fff;text-align:left;padding:10px}td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top}tr:nth-child(even) td{background:var(--soft)}
+td .ar{font-size:1.35rem;line-height:1.8;margin:0}
+.steps{counter-reset:s;list-style:none;padding:0}
+.steps li{counter-increment:s;position:relative;padding:12px 14px 12px 56px;background:var(--card);border:1px solid var(--line);border-radius:14px;margin:9px 0}
+.steps li:before{content:counter(s);position:absolute;left:12px;top:11px;width:32px;height:32px;border-radius:50%;background:var(--gold);color:#fff;font-weight:800;display:grid;place-items:center}
+.steps .ar{font-size:1.4rem;line-height:1.9;margin:4px 0}
+.tag{font-size:.72rem;font-weight:700;background:var(--goldsoft);color:var(--gold);padding:2px 9px;border-radius:99px;margin-left:6px}
+/* quiz */
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;margin:9px 0;padding:0 16px;transition:.2s}
+details[open]{background:var(--soft)}summary{cursor:pointer;font-weight:700;padding:14px 0;color:var(--em)}
+details p{padding-bottom:12px}
+.prog{height:10px;background:var(--line);border-radius:99px;overflow:hidden;margin:10px 0}.prog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--em),var(--gold));transition:.4s}
+.chk label{display:flex;gap:10px;align-items:flex-start;padding:8px 4px;cursor:pointer}.chk input{accent-color:var(--em);width:19px;height:19px;margin-top:4px}
+footer{text-align:center;color:var(--muted);padding:30px 16px;font-size:.88rem}
+@media(max-width:560px){.chead{flex-direction:column;align-items:flex-start;gap:6px}.big{font-size:2.8rem}}
+@media print{#intro,nav{display:none}.reveal{opacity:1;transform:none}.chead{print-color-adjust:exact}}
+@media(prefers-reduced-motion:reduce){#intro{animation-delay:1s}#intro *{animation-duration:.01s!important;animation-delay:0s!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<div id="intro" aria-hidden="true">
+  <svg class="star" viewBox="0 0 200 200"><path d="M100 10 L140 60 L190 100 L140 140 L100 190 L60 140 L10 100 L60 60 Z"/><path d="M100 10 L190 100 L100 190 L10 100 Z M60 60 L140 60 L140 140 L60 140 Z"/><circle cx="100" cy="100" r="46"/><circle cx="100" cy="100" r="92"/></svg>
+  <div class="stack">
+    <div style="height:min(60vw,260px)"></div>
+    <div class="bis">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ</div>
+    <div class="t">Bismillāhir-raḥmānir-raḥīm</div>
+    <div class="ttl">Kisi-Kisi PAI · Bab 1–4</div>
+    <div class="bar"><i></i></div>
+  </div>
+  <button class="skip" onclick="document.getElementById('intro').style.display='none'">Lewati ›</button>
+</div>
+
+<header><div class="hero">
+  <div class="ar">اطْلُبِ الْعِلْمَ</div>
+  <h1>Pendidikan Agama Islam</h1>
+  <p>Pembahasan lengkap Bab 1–4 sesuai kisi-kisi: tulisan Arab, transliterasi Latin, dan arti dalam bahasa Indonesia.</p>
+  <div class="chips"><span class="chip">📖 Al-Qur’an &amp; Tajwid</span><span class="chip">📜 Kitab-kitab Allah</span><span class="chip">🤝 Amanah &amp; Jujur</span><span class="chip">🌙 Salat Sunah &amp; Jenazah</span></div>
+</div></header>
+
+<nav><a href="#bab1">Bab 1</a><a href="#bab2">Bab 2</a><a href="#bab3">Bab 3</a><a href="#bab4">Bab 4</a><a href="#latihan">Latihan</a></nav>
+
+<main>
+
+<!-- ================= BAB 1 ================= -->
+<section class="chapter" id="bab1">
+<div class="chead reveal"><div class="big">01</div><div><small>Bab 1</small><h2>Inspirasi Al-Qur’an: Melestarikan Alam, Menjaga Kehidupan</h2></div></div>
+
+<h3 class="reveal">A. Infografik Ayat</h3>
+
+<div class="ayat reveal"><span class="lbl">Q.S. Ar-Rum/30 : 40</span>
+<p class="ar">اللَّهُ الَّذِي خَلَقَكُمْ ثُمَّ رَزَقَكُمْ ثُمَّ يُمِيتُكُمْ ثُمَّ يُحْيِيكُمْ ۖ هَلْ مِنْ شُرَكَائِكُمْ مَنْ يَفْعَلُ مِنْ ذَٰلِكُمْ مِنْ شَيْءٍ ۚ سُبْحَانَهُ وَتَعَالَىٰ عَمَّا يُشْرِكُونَ</p>
+<p class="lt">Allāhul-lażī khalaqakum ṡumma razaqakum ṡumma yumītukum ṡumma yuḥyīkum, hal min syurakā’ikum man yaf‘alu min żālikum min syai’, subḥānahū wa ta‘ālā ‘ammā yusyrikūn.</p>
+<p class="id"><b>Artinya:</b> Allah-lah yang menciptakanmu, kemudian memberimu rezeki, kemudian mematikanmu, kemudian menghidupkanmu (kembali). Adakah di antara sekutu-sekutumu yang dapat berbuat sesuatu dari yang demikian itu? Mahasuci Dia dan Mahatinggi dari apa yang mereka persekutukan.</p></div>
+<ul class="reveal"><li><b>Pesan utama:</b> hanya Allah yang mencipta, memberi rezeki, mematikan, dan menghidupkan kembali.</li><li><b>Kaitan lingkungan:</b> rezeki berasal dari alam, maka alam wajib dijaga, bukan dirusak.</li></ul>
+
+<div class="ayat reveal"><span class="lbl">Q.S. Ibrahim/14 : 32</span>
+<p class="ar">اللَّهُ الَّذِي خَلَقَ السَّمَاوَاتِ وَالْأَرْضَ وَأَنْزَلَ مِنَ السَّمَاءِ مَاءً فَأَخْرَجَ بِهِ مِنَ الثَّمَرَاتِ رِزْقًا لَكُمْ ۖ وَسَخَّرَ لَكُمُ الْفُلْكَ لِتَجْرِيَ فِي الْبَحْرِ بِأَمْرِهِ ۖ وَسَخَّرَ لَكُمُ الْأَنْهَارَ</p>
+<p class="lt">Allāhul-lażī khalaqas-samāwāti wal-arḍa wa anzala minas-samā’i mā’an fa akhraja bihī minaṡ-ṡamarāti rizqal lakum, wa sakhkhara lakumul-fulka litajriya fil-baḥri bi’amrih, wa sakhkhara lakumul-anhār.</p>
+<p class="id"><b>Artinya:</b> Allah-lah yang menciptakan langit dan bumi dan menurunkan air hujan dari langit, lalu Dia mengeluarkan dengan hujan itu berbagai buah-buahan sebagai rezeki untukmu; Dia menundukkan kapal bagimu agar berlayar di lautan dengan kehendak-Nya, dan Dia menundukkan sungai-sungai bagimu.</p></div>
+<ul class="reveal"><li><b>Pesan utama:</b> hujan, tumbuhan, laut, dan sungai adalah karunia Allah.</li><li><b>Penerapan:</b> hemat air, jaga sungai, tidak buang sampah sembarangan, memakai sumber daya secara bijak.</li></ul>
+
+<div class="ayat reveal"><span class="lbl">Q.S. Az-Zukhruf/43 : 13</span>
+<p class="ar">لِتَسْتَوُوا عَلَىٰ ظُهُورِهِ ثُمَّ تَذْكُرُوا نِعْمَةَ رَبِّكُمْ إِذَا اسْتَوَيْتُمْ عَلَيْهِ وَتَقُولُوا سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَٰذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ</p>
+<p class="lt">Litastawū ‘alā ẓuhūrihī ṡumma tażkurū ni‘mata rabbikum iżastawaitum ‘alaihi wa taqūlū subḥānal-lażī sakhkhara lanā hāżā wa mā kunnā lahū muqrinīn.</p>
+<p class="id"><b>Artinya:</b> Agar kamu duduk di atas punggungnya, lalu kamu mengingat nikmat Tuhanmu apabila kamu telah duduk di atasnya, dan mengucapkan, “Mahasuci Dia yang telah menundukkan semua ini bagi kami, padahal sebelumnya kami tidak mampu menguasainya.”</p></div>
+<ul class="reveal"><li><b>Pesan utama:</b> bersyukur atas kendaraan dan fasilitas; mulai perjalanan dengan doa.</li><li><b>Penerapan:</b> berkendara tertib, tidak mencemari lingkungan.</li></ul>
+<div class="tip reveal"><b>Kesimpulan 3 ayat:</b> Allah menciptakan dan menyediakan kebutuhan hidup → manusia wajib <b>bersyukur</b>, tidak berlebihan, dan <b>menjaga alam</b>.</div>
+
+<h3 class="reveal">B. Talab Al-‘Ilmi <span class="tag">طَلَبُ الْعِلْمِ</span></h3>
+<p class="reveal"><i>Talab al-‘ilmi</i> = usaha menuntut ilmu. Ilmu Al-Qur’an mencakup membaca, menulis, menghafal, menerjemahkan, dan memahami isi.</p>
+
+<h4 class="reveal">1. Belajar membaca Al-Qur’an dengan fasih</h4>
+<div class="grid reveal">
+<div class="mini"><p class="ar">التَّفْخِيمُ</p><h5>Tafkhim</h5><p class="sub">Tebal / penuh</p>
+<p>Huruf dibaca dengan suara tebal. Yaitu <b>huruf isti‘la</b> (7 huruf):</p>
+<p class="ar" style="text-align:center">خ ص ض غ ط ق ظ</p>
+<p class="lt">Dihafal: <b>Khuṣṣa ḍagṭin qiẓ</b> (خُصَّ ضَغْطٍ قِظْ)</p>
+<p>Contoh: <span class="ar" style="display:inline;font-size:1.4rem">قَالَ</span> (<i>qāla</i>), <span class="ar" style="display:inline;font-size:1.4rem">صَبَرَ</span> (<i>ṣabara</i>)</p></div>
+<div class="mini"><p class="ar">التَّرْقِيقُ</p><h5>Tarqiq</h5><p class="sub">Tipis / ringan</p>
+<p>Huruf dibaca dengan suara tipis. Hampir semua huruf hijaiyah selain huruf isti‘la dibaca tipis.</p>
+<p>Contoh: <span class="ar" style="display:inline;font-size:1.4rem">سَمِيعٌ</span> (<i>samī‘un</i>), <span class="ar" style="display:inline;font-size:1.4rem">بِسْمِ</span> (<i>bismi</i>)</p></div>
+</div>
+<div class="note reveal"><b>Istilah:</b> di kisi-kisi tertulis “tafkin”; istilah tajwid yang benar adalah <b>tafkhim</b>.</div>
+
+<div class="tbl reveal"><table><tr><th>Huruf khusus</th><th>Tebal (tafkhim)</th><th>Tipis (tarqiq)</th></tr>
+<tr><td><b>Lam lafaz Allah</b> (ﷲ)</td><td>Setelah fathah/dammah<br><span class="ar">رَسُولُ اللَّهِ</span><i>Rasūlullāh</i></td><td>Setelah kasrah<br><span class="ar">بِسْمِ اللَّهِ</span><i>Bismillāh</i></td></tr>
+<tr><td><b>Huruf Ra</b> (ر)</td><td>Berharakat fathah/dammah<br><span class="ar">رَبِّ</span><i>Rabbi</i></td><td>Berharakat kasrah<br><span class="ar">رِزْقًا</span><i>Rizqan</i></td></tr></table></div>
+<p class="warn reveal">Ra dan lam lafaz Allah punya rincian tambahan (misalnya ra sukun). Pelajari lebih dalam bersama guru.</p>
+
+<h4 class="reveal">2. Belajar menulis dan menghafal Al-Qur’an</h4>
+<div class="grid reveal">
+<div class="mini"><h5>✍️ Menulis</h5><p>Menyalin ayat dengan benar: bentuk huruf, sambungan, harakat, dan tanda baca.</p></div>
+<div class="mini"><h5>🧠 Menghafal</h5><p>Mengulang teratur, menyimak bacaan benar, memahami makna, dan <i>murajaah</i> (mengulang hafalan).</p></div>
+<div class="mini"><h5>🤲 Adab</h5><p>Bersuci, menghormati mushaf, tidak bercanda saat belajar.</p></div></div>
+<div class="ayat reveal"><span class="lbl">Hadis (HR. Bukhari)</span>
+<p class="ar">خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ</p>
+<p class="lt">Khairukum man ta‘allamal-Qur’āna wa ‘allamahū.</p>
+<p class="id"><b>Artinya:</b> Sebaik-baik kalian adalah orang yang belajar Al-Qur’an dan mengajarkannya.</p></div>
+
+<h4 class="reveal">3. Belajar menerjemahkan</h4>
+<p class="reveal">Mengalihkan makna ayat dari bahasa Arab ke bahasa yang dipahami. Terjemahan membantu memahami arti umum, tetapi tidak menggantikan <i>tafsir</i>.</p>
+<h4 class="reveal">4. Belajar memahami kandungan ayat</h4>
+<ol class="steps reveal"><li>Baca ayat dengan benar.</li><li>Baca terjemahannya.</li><li>Pelajari penjelasan/tafsir.</li><li>Temukan pesan utama (perintah, larangan, nilai).</li><li>Terapkan dalam kehidupan sehari-hari.</li></ol>
+</section>
+
+<!-- ================= BAB 2 ================= -->
+<section class="chapter" id="bab2">
+<div class="chead reveal"><div class="big">02</div><div><small>Bab 2</small><h2>Meyakini Kitab-Kitab Allah, Menjadi Generasi Pencinta Al-Qur’an yang Toleran</h2></div></div>
+
+<h3 class="reveal">A. Talab Al-‘Ilmi</h3>
+<h4 class="reveal">1. Pengertian iman kepada kitab Allah <span class="tag">الْإِيمَانُ بِالْكُتُبِ</span></h4>
+<p class="reveal">Meyakini sepenuh hati bahwa Allah menurunkan wahyu berupa kitab kepada para rasul sebagai petunjuk hidup manusia. Ini rukun iman ketiga.</p>
+<div class="ayat reveal"><span class="lbl">Q.S. Al-Baqarah/2 : 285 (potongan)</span>
+<p class="ar">آمَنَ الرَّسُولُ بِمَا أُنْزِلَ إِلَيْهِ مِنْ رَبِّهِ وَالْمُؤْمِنُونَ ۚ كُلٌّ آمَنَ بِاللَّهِ وَمَلَائِكَتِهِ وَكُتُبِهِ وَرُسُلِهِ</p>
+<p class="lt">Āmanar-rasūlu bimā unzila ilaihi mir rabbihī wal-mu’minūn, kullun āmana billāhi wa malā’ikatihī wa kutubihī wa rusulih.</p>
+<p class="id"><b>Artinya:</b> Rasul telah beriman kepada apa yang diturunkan kepadanya dari Tuhannya, begitu pula orang-orang mukmin. Semuanya beriman kepada Allah, malaikat-malaikat-Nya, kitab-kitab-Nya, dan rasul-rasul-Nya.</p></div>
+
+<h4 class="reveal">2. Nama kitab-kitab Allah</h4>
+<div class="grid reveal">
+<div class="mini"><p class="ar">التَّوْرَاةُ</p><h5>At-Taurāt</h5><p class="sub">Nabi Musa a.s.</p><p>Petunjuk bagi Bani Israil.</p></div>
+<div class="mini"><p class="ar">الزَّبُورُ</p><h5>Az-Zabūr</h5><p class="sub">Nabi Dawud a.s.</p><p>Berisi pujian, zikir, nasihat.</p></div>
+<div class="mini"><p class="ar">الْإِنْجِيلُ</p><h5>Al-Injīl</h5><p class="sub">Nabi Isa a.s.</p><p>Petunjuk bagi umat di masa Nabi Isa.</p></div>
+<div class="mini"><p class="ar">صُحُفُ إِبْرَاهِيمَ وَمُوسَى</p><h5>Ṣuḥuf Ibrāhīm wa Mūsā</h5><p class="sub">Nabi Ibrahim &amp; Musa a.s.</p><p>Lembaran-lembaran wahyu.</p></div>
+<div class="mini" style="border-color:var(--gold)"><p class="ar">الْقُرْآنُ</p><h5>Al-Qur’ān</h5><p class="sub">Nabi Muhammad saw.</p><p>Wahyu terakhir, untuk seluruh manusia, penyempurna tauhid.</p></div></div>
+<div class="ayat reveal"><span class="lbl">Q.S. Al-Hijr/15 : 9</span>
+<p class="ar">إِنَّا نَحْنُ نَزَّلْنَا الذِّكْرَ وَإِنَّا لَهُ لَحَافِظُونَ</p>
+<p class="lt">Innā naḥnu nazzalnaż-żikra wa innā lahū laḥāfiẓūn.</p>
+<p class="id"><b>Artinya:</b> Sesungguhnya Kami yang menurunkan Al-Qur’an, dan Kami pula yang benar-benar memeliharanya.</p></div>
+
+<h4 class="reveal">3. Menjadi generasi pencinta Al-Qur’an</h4>
+<div class="grid reveal">
+<div class="mini"><h5>📖 Membaca</h5><p>Rutin, dengan tajwid yang benar.</p></div>
+<div class="mini"><h5>💡 Memahami</h5><p>Mempelajari arti dan kandungan.</p></div>
+<div class="mini"><h5>🌱 Mengamalkan</h5><p>Jujur, adil, kasih sayang, bertanggung jawab.</p></div>
+<div class="mini"><h5>📲 Teknologi</h5><p>Belajar dari sumber tepercaya, jaga adab.</p></div></div>
+
+<h4 class="reveal">4. Hubungan dengan umat yang beriman kepada kitab terdahulu</h4>
+<div class="ayat reveal"><span class="lbl">Q.S. Al-Kafirun/109 : 6</span>
+<p class="ar">لَكُمْ دِينُكُمْ وَلِيَ دِينِ</p>
+<p class="lt">Lakum dīnukum wa liya dīn.</p>
+<p class="id"><b>Artinya:</b> Untukmu agamamu, dan untukkulah agamaku.</p></div>
+<div class="ayat reveal"><span class="lbl">Q.S. Al-Baqarah/2 : 256 (potongan)</span>
+<p class="ar">لَا إِكْرَاهَ فِي الدِّينِ</p>
+<p class="lt">Lā ikrāha fid-dīn.</p>
+<p class="id"><b>Artinya:</b> Tidak ada paksaan dalam (menganut) agama.</p></div>
+<ul class="reveal"><li>Menghormati ibadah orang lain.</li><li>Tidak menghina kitab suci, nabi, atau keyakinan agama lain.</li><li>Bekerja sama dalam urusan sosial &amp; kebaikan (tetangga, lingkungan).</li><li>Tidak memaksakan keyakinan.</li><li>Menjaga batas akidah dan ibadah masing-masing.</li></ul>
+<div class="tip reveal"><b>Toleransi</b> = menghargai perbedaan dan hidup damai berdampingan, <u>bukan</u> mencampuradukkan ajaran agama.</div>
+</section>
+
+<!-- ================= BAB 3 ================= -->
+<section class="chapter" id="bab3">
+<div class="chead reveal"><div class="big">03</div><div><small>Bab 3</small><h2>Menjadi Pribadi Berintegritas dengan Sifat Amanah dan Jujur</h2></div></div>
+
+<h3 class="reveal">1. Pengertian Amanah dan Jujur</h3>
+<div class="grid reveal">
+<div class="mini"><p class="ar">الْأَمَانَةُ</p><h5>Amanah</h5><p class="sub">Al-Amānah</p><p>Dapat dipercaya dalam menjaga dan melaksanakan titipan atau tanggung jawab.</p></div>
+<div class="mini"><p class="ar">الصِّدْقُ</p><h5>Jujur</h5><p class="sub">Aṣ-Ṣidq</p><p>Selaras antara perkataan, perbuatan, dan kenyataan; tidak menipu.</p></div></div>
+<div class="ayat reveal"><span class="lbl">Q.S. An-Nisa/4 : 58 (potongan)</span>
+<p class="ar">إِنَّ اللَّهَ يَأْمُرُكُمْ أَنْ تُؤَدُّوا الْأَمَانَاتِ إِلَىٰ أَهْلِهَا</p>
+<p class="lt">Innallāha ya’murukum an tu’addul-amānāti ilā ahlihā.</p>
+<p class="id"><b>Artinya:</b> Sesungguhnya Allah menyuruhmu menyampaikan amanah kepada yang berhak menerimanya.</p></div>
+<div class="ayat reveal"><span class="lbl">Q.S. At-Taubah/9 : 119</span>
+<p class="ar">يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَكُونُوا مَعَ الصَّادِقِينَ</p>
+<p class="lt">Yā ayyuhal-lażīna āmanuttaqullāha wa kūnū ma‘aṣ-ṣādiqīn.</p>
+<p class="id"><b>Artinya:</b> Wahai orang-orang yang beriman, bertakwalah kepada Allah dan bersamalah dengan orang-orang yang benar (jujur).</p></div>
+
+<h4 class="reveal">Tiga bentuk amanah</h4>
+<div class="grid reveal">
+<div class="mini"><h5>🕌 Kepada Allah swt.</h5><p>Menjalankan perintah dan menjauhi larangan-Nya.</p><p><i>Contoh:</i> salat, bersyukur, menjaga alam.</p></div>
+<div class="mini"><h5>🤝 Kepada sesama manusia</h5><p>Menjaga hak, kepercayaan, titipan, dan janji.</p><p><i>Contoh:</i> mengembalikan pinjaman, tidak menyalahgunakan uang kas.</p></div>
+<div class="mini"><h5>🧍 Kepada diri sendiri</h5><p>Menggunakan waktu, kemampuan, dan kesehatan dengan bertanggung jawab.</p><p><i>Contoh:</i> belajar sungguh-sungguh, istirahat cukup.</p></div></div>
+
+<h3 class="reveal">2. Cara Berperilaku Amanah dan Jujur</h3>
+<ol class="steps reveal"><li>Berkata sesuai fakta, tidak melebih-lebihkan.</li><li>Menepati janji, atau jujur menyampaikan jika tidak mampu.</li><li>Tidak menyontek atau mengambil hasil kerja orang lain.</li><li>Menjaga dan mengembalikan barang titipan tepat waktu.</li><li>Berani mengakui kesalahan dan memperbaikinya.</li><li>Memakai uang, waktu, fasilitas sesuai tujuannya.</li><li>Memeriksa informasi sebelum menyebarkannya (tabayun).</li></ol>
+<div class="ayat reveal"><span class="lbl">Hadis tanda orang munafik (HR. Bukhari &amp; Muslim)</span>
+<p class="ar">آيَةُ الْمُنَافِقِ ثَلَاثٌ: إِذَا حَدَّثَ كَذَبَ، وَإِذَا وَعَدَ أَخْلَفَ، وَإِذَا اؤْتُمِنَ خَانَ</p>
+<p class="lt">Āyatul-munāfiqi ṡalāṡ: iżā ḥaddaṡa każaba, wa iżā wa‘ada akhlafa, wa iża’tumina khāna.</p>
+<p class="id"><b>Artinya:</b> Tanda orang munafik ada tiga: jika berbicara ia berdusta, jika berjanji ia mengingkari, dan jika dipercaya ia berkhianat.</p></div>
+
+<h3 class="reveal">3. Hikmah bagi Masa Depan Generasi</h3>
+<div class="grid reveal">
+<div class="mini"><h5>🌟 Dipercaya orang</h5><p>Hubungan sehat di keluarga, sekolah, masyarakat.</p></div>
+<div class="mini"><h5>🛡️ Integritas</h5><p>Tetap benar meski tidak diawasi.</p></div>
+<div class="mini"><h5>💼 Siap bertanggung jawab</h5><p>Lebih siap menghadapi tugas dan pekerjaan.</p></div>
+<div class="mini"><h5>⚖️ Lingkungan adil</h5><p>Mengurangi curang, bohong, dan penyalahgunaan wewenang.</p></div>
+<div class="mini"><h5>🕊️ Hati tenang</h5><p>Tidak terbebani menutupi kesalahan.</p></div>
+<div class="mini"><h5>🏅 Menjadi teladan</h5><p>Meneladani Rasulullah saw. yang digelari <i>Al-Amīn</i> (الْأَمِينُ).</p></div></div>
+<div class="tip reveal"><b>Bedakan:</b> amanah menekankan <u>tanggung jawab &amp; menjaga kepercayaan</u>; jujur menekankan <u>kebenaran ucapan &amp; tindakan</u>. Keduanya saling melengkapi.</div>
+</section>
+
+<!-- ================= BAB 4 ================= -->
+<section class="chapter" id="bab4">
+<div class="chead reveal"><div class="big">04</div><div><small>Bab 4</small><h2>Ibadah dengan Disiplin dan Penuh Harapan kepada Allah serta Peduli terhadap Sesama</h2></div></div>
+
+<h3 class="reveal">1A. Salat Gerhana <span class="tag">صَلَاةُ الْكُسُوفِ / الْخُسُوفِ</span></h3>
+<div class="card reveal"><ul>
+<li><b>Pengertian:</b> salat sunah saat terjadi gerhana. Gerhana matahari = <i>kusūf</i> (كُسُوف), gerhana bulan = <i>khusūf</i> (خُسُوف).</li>
+<li><b>Hukum:</b> sunah muakkad (sangat dianjurkan), dianjurkan berjamaah.</li>
+<li><b>Waktu:</b> selama gerhana berlangsung sampai selesai.</li>
+<li><b>Jumlah:</b> 2 rakaat; setiap rakaat <b>2 kali berdiri (Al-Fatihah + surah) dan 2 kali rukuk</b>.</li>
+<li><b>Bacaan:</b> menurut mazhab Syafi‘i yang umum diajarkan, gerhana matahari dibaca pelan (<i>sirr</i>) dan gerhana bulan dikeraskan (<i>jahr</i>).</li></ul></div>
+<div class="ayat reveal"><span class="lbl">Niat gerhana matahari</span>
+<p class="ar">أُصَلِّي سُنَّةً لِكُسُوفِ الشَّمْسِ رَكْعَتَيْنِ إِمَامًا / مَأْمُومًا لِلَّهِ تَعَالَى</p>
+<p class="lt">Uṣallī sunnatan likusūfisy-syamsi rak‘ataini imāman / ma’mūman lillāhi ta‘ālā.</p>
+<p class="id"><b>Artinya:</b> Aku berniat salat sunah gerhana matahari dua rakaat sebagai imam / makmum karena Allah Ta‘ala.</p></div>
+<div class="ayat reveal"><span class="lbl">Niat gerhana bulan</span>
+<p class="ar">أُصَلِّي سُنَّةً لِخُسُوفِ الْقَمَرِ رَكْعَتَيْنِ إِمَامًا / مَأْمُومًا لِلَّهِ تَعَالَى</p>
+<p class="lt">Uṣallī sunnatan likhusūfil-qamari rak‘ataini imāman / ma’mūman lillāhi ta‘ālā.</p>
+<p class="id"><b>Artinya:</b> Aku berniat salat sunah gerhana bulan dua rakaat sebagai imam / makmum karena Allah Ta‘ala.</p></div>
+<h4 class="reveal">Tata cara</h4>
+<ol class="steps reveal">
+<li>Niat dan takbiratul ihram, doa iftitah, Al-Fatihah, lalu surah panjang.</li>
+<li><b>Rukuk pertama</b> (lama) → iktidal.</li>
+<li>Al-Fatihah + surah lagi → <b>rukuk kedua</b> → iktidal.</li>
+<li>Sujud dua kali seperti salat biasa.</li>
+<li>Rakaat kedua: ulangi (dua berdiri, dua rukuk), lalu dua sujud.</li>
+<li>Tasyahud akhir dan salam. Imam dapat menyampaikan khutbah/nasihat.</li></ol>
+<div class="ayat reveal"><span class="lbl">Dalil (HR. Bukhari &amp; Muslim, ringkas)</span>
+<p class="ar">إِنَّ الشَّمْسَ وَالْقَمَرَ آيَتَانِ مِنْ آيَاتِ اللَّهِ</p>
+<p class="lt">Innasy-syamsa wal-qamara āyatāni min āyātillāh.</p>
+<p class="id"><b>Artinya:</b> Sesungguhnya matahari dan bulan adalah dua tanda dari tanda-tanda (kebesaran) Allah.</p></div>
+
+<h3 class="reveal">1B. Salat Istiska <span class="tag">صَلَاةُ الِاسْتِسْقَاءِ</span></h3>
+<div class="card reveal"><ul>
+<li><b>Pengertian:</b> salat sunah memohon hujan saat kemarau/kekeringan.</li>
+<li><b>Hukum:</b> sunah muakkad ketika dibutuhkan.</li>
+<li><b>Tempat:</b> berjamaah, biasanya di lapangan terbuka.</li>
+<li><b>Tujuan:</b> memohon hujan yang bermanfaat, mengakui kelemahan diri, bertobat, memperbaiki diri.</li></ul></div>
+<div class="ayat reveal"><span class="lbl">Niat salat istiska</span>
+<p class="ar">أُصَلِّي سُنَّةً لِلِاسْتِسْقَاءِ رَكْعَتَيْنِ إِمَامًا / مَأْمُومًا لِلَّهِ تَعَالَى</p>
+<p class="lt">Uṣallī sunnatan lil-istisqā’i rak‘ataini imāman / ma’mūman lillāhi ta‘ālā.</p>
+<p class="id"><b>Artinya:</b> Aku berniat salat sunah istiska dua rakaat sebagai imam / makmum karena Allah Ta‘ala.</p></div>
+<ol class="steps reveal"><li>Memperbanyak istigfar, sedekah, tobat, dan memperbaiki hubungan dengan sesama.</li><li>Salat 2 rakaat berjamaah (seperti salat Id, dengan takbir tambahan).</li><li>Imam berkhutbah, lalu memperbanyak istigfar dan doa meminta hujan.</li><li>Berdoa sungguh-sungguh, berharap hanya kepada Allah.</li></ol>
+<div class="ayat reveal"><span class="lbl">Doa memohon hujan</span>
+<p class="ar">اللَّهُمَّ اسْقِنَا غَيْثًا مُغِيثًا هَنِيئًا مَرِيئًا سَحًّا عَامًّا طَبَقًا دَائِمًا</p>
+<p class="lt">Allāhummasqinā gaiṡan mugīṡan hanī’an marī’an saḥḥan ‘āmman ṭabaqan dā’imā.</p>
+<p class="id"><b>Artinya:</b> Ya Allah, turunkanlah kepada kami hujan yang menolong, menyenangkan, menyuburkan, lebat, merata, menyeluruh, dan terus-menerus.</p></div>
+<div class="ayat reveal"><span class="lbl">Q.S. Nuh/71 : 10–11</span>
+<p class="ar">فَقُلْتُ اسْتَغْفِرُوا رَبَّكُمْ إِنَّهُ كَانَ غَفَّارًا ۝ يُرْسِلِ السَّمَاءَ عَلَيْكُمْ مِدْرَارًا</p>
+<p class="lt">Fa qultustagfirū rabbakum innahū kāna gaffārā. Yursilis-samā’a ‘alaikum midrārā.</p>
+<p class="id"><b>Artinya:</b> Aku (Nuh) berkata, “Mohonlah ampun kepada Tuhanmu, sungguh Dia Maha Pengampun, niscaya Dia akan mengirimkan hujan yang lebat kepadamu.”</p></div>
+<div class="warn reveal">Jumlah/posisi takbir tambahan dan urutan khutbah ada perbedaan pendapat fikih. Ikuti panduan guru/mazhab di sekolah.</div>
+
+<h3 class="reveal">1C. Salat Jenazah <span class="tag">صَلَاةُ الْجَنَازَةِ</span></h3>
+<div class="card reveal"><ul>
+<li><b>Pengertian:</b> salat untuk mendoakan muslim yang meninggal.</li>
+<li><b>Hukum:</b> <i>fardu kifayah</i> (kewajiban bersama; jika sebagian sudah melakukan, gugur bagi yang lain).</li>
+<li><b>Ciri:</b> berdiri (bagi yang mampu), <b>4 takbir</b>, tanpa rukuk, iktidal, sujud, dan duduk, lalu salam.</li>
+<li><b>Syarat:</b> jenazah sudah dimandikan &amp; dikafani, diletakkan di depan jamaah, suci, menutup aurat, menghadap kiblat.</li></ul></div>
+
+<div class="ayat reveal"><span class="lbl">Niat — jenazah laki-laki</span>
+<p class="ar">أُصَلِّي عَلَى هَذَا الْمَيِّتِ أَرْبَعَ تَكْبِيرَاتٍ فَرْضَ كِفَايَةٍ إِمَامًا / مَأْمُومًا لِلَّهِ تَعَالَى</p>
+<p class="lt">Uṣallī ‘alā hāżal-mayyiti arba‘a takbīrātin farḍa kifāyatin imāman / ma’mūman lillāhi ta‘ālā.</p>
+<p class="id"><b>Artinya:</b> Aku berniat menyalatkan jenazah laki-laki ini empat takbir, fardu kifayah, sebagai imam / makmum karena Allah Ta‘ala.</p></div>
+<div class="ayat reveal"><span class="lbl">Niat — jenazah perempuan</span>
+<p class="ar">أُصَلِّي عَلَى هَذِهِ الْمَيِّتَةِ أَرْبَعَ تَكْبِيرَاتٍ فَرْضَ كِفَايَةٍ إِمَامًا / مَأْمُومًا لِلَّهِ تَعَالَى</p>
+<p class="lt">Uṣallī ‘alā hāżihil-mayyitati arba‘a takbīrātin farḍa kifāyatin imāman / ma’mūman lillāhi ta‘ālā.</p>
+<p class="id"><b>Artinya:</b> Aku berniat menyalatkan jenazah perempuan ini empat takbir, fardu kifayah, sebagai imam / makmum karena Allah Ta‘ala.</p></div>
+
+<h4 class="reveal">Urutan empat takbir</h4>
+<ol class="steps reveal">
+<li><b>Takbir 1</b> — niat &amp; takbiratul ihram, baca Al-Fatihah.</li>
+<li><b>Takbir 2</b> — selawat Nabi:
+<p class="ar">اللَّهُمَّ صَلِّ عَلَى سَيِّدِنَا مُحَمَّدٍ</p><p class="lt">Allāhumma ṣalli ‘alā sayyidinā Muḥammad.</p><p>Ya Allah, limpahkan selawat kepada junjungan kami Muhammad.</p></li>
+<li><b>Takbir 3</b> — doa untuk jenazah (lihat tabel di bawah).</li>
+<li><b>Takbir 4</b> — doa penutup:
+<p class="ar">اللَّهُمَّ لَا تَحْرِمْنَا أَجْرَهُ وَلَا تَفْتِنَّا بَعْدَهُ وَاغْفِرْ لَنَا وَلَهُ</p><p class="lt">Allāhumma lā taḥrimnā ajrahū wa lā taftinnā ba‘dahū waghfir lanā wa lahū.</p><p>Ya Allah, jangan halangi kami dari pahalanya, jangan timpakan fitnah kepada kami sepeninggalnya, dan ampunilah kami serta dia.</p></li>
+<li><b>Salam</b>:
+<p class="ar">السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ</p><p class="lt">Assalāmu ‘alaikum wa raḥmatullāh.</p></li></ol>
+
+<div class="tbl reveal"><table><tr><th>Hal</th><th>Jenazah laki-laki</th><th>Jenazah perempuan</th></tr>
+<tr><td><b>Doa takbir 3</b></td><td><span class="ar">اللَّهُمَّ اغْفِرْ لَهُ وَارْحَمْهُ وَعَافِهِ وَاعْفُ عَنْهُ</span><i>Allāhummaghfir lahū warḥamhu wa ‘āfihi wa‘fu ‘anhu.</i><br>“Ya Allah, ampunilah dia, rahmatilah dia, berilah keselamatan kepadanya, dan maafkanlah dia.”</td>
+<td><span class="ar">اللَّهُمَّ اغْفِرْ لَهَا وَارْحَمْهَا وَعَافِهَا وَاعْفُ عَنْهَا</span><i>Allāhummaghfir lahā warḥamhā wa ‘āfihā wa‘fu ‘anhā.</i><br>“Ya Allah, ampunilah dia (perempuan), rahmatilah dia, berilah keselamatan kepadanya, dan maafkanlah dia.”</td></tr>
+<tr><td><b>Kata ganti</b></td><td><i>-hu</i> (هُ)</td><td><i>-hā</i> (هَا)</td></tr>
+<tr><td><b>Posisi imam</b> (umum, mazhab Syafi‘i)</td><td>Sejajar kepala jenazah</td><td>Sejajar bagian tengah/pinggang</td></tr>
+<tr><td><b>Jumlah takbir</b></td><td colspan="2">Sama: 4 takbir, Al-Fatihah, selawat, doa jenazah, salam.</td></tr></table></div>
+
+<h3 class="reveal">2. Ibadah dengan Disiplin &amp; Penuh Harapan</h3>
+<div class="grid reveal">
+<div class="mini"><h5>⏰ Disiplin waktu</h5><p>Beribadah sesuai sebab dan waktunya.</p></div>
+<div class="mini"><h5>📋 Tertib</h5><p>Menjalankan rukun dan urutan dengan benar.</p></div>
+<div class="mini"><h5>💛 Ikhlas</h5><p>Karena Allah, bukan karena pujian.</p></div>
+<div class="mini"><h5>🤲 Tawakal</h5><p>Berusaha, berdoa, lalu pasrah pada Allah.</p></div>
+<div class="mini"><h5>🌈 Optimis</h5><p>Tidak putus asa dari rahmat Allah.</p></div>
+<div class="mini"><h5>🔍 Introspeksi</h5><p>Memperbaiki diri dan peduli sesama.</p></div></div>
+<div class="ayat reveal"><span class="lbl">Q.S. Az-Zumar/39 : 53 (potongan)</span>
+<p class="ar">لَا تَقْنَطُوا مِنْ رَحْمَةِ اللَّهِ</p>
+<p class="lt">Lā taqnaṭū min raḥmatillāh.</p>
+<p class="id"><b>Artinya:</b> Janganlah kamu berputus asa dari rahmat Allah.</p></div>
+
+<h3 class="reveal">3. Nilai Kepedulian Sosial dalam Salat Jenazah</h3>
+<ul class="reveal"><li>Mendoakan agar yang wafat diampuni dan dirahmati.</li><li>Menghibur dan mendukung keluarga yang berduka.</li><li>Pengingat bahwa setiap manusia akan wafat → siapkan amal baik.</li><li>Menguatkan persaudaraan dan gotong royong mengurus jenazah.</li><li>Kesetaraan: setiap muslim berhak didoakan dan dihormati.</li></ul>
+<div class="tip reveal"><b>Inti Bab 4:</b> gerhana → kebesaran Allah; istiska → doa &amp; harapan; jenazah → doa, solidaritas, kepedulian sosial.</div>
+</section>
+
+<!-- ================= LATIHAN ================= -->
+<section class="chapter" id="latihan">
+<div class="chead reveal"><div class="big">✓</div><div><small>Persiapan ujian</small><h2>Latihan &amp; Cek Belajar</h2></div></div>
+<h3 class="reveal">Flashcard (klik untuk lihat jawaban)</h3>
+<div class="reveal">
+<details><summary>Apa 3 ayat infografik Bab 1 dan tema masing-masing?</summary><p>Ar-Rum:40 (Allah pencipta &amp; pemberi rezeki), Ibrahim:32 (karunia alam: hujan, buah, laut, sungai), Az-Zukhruf:13 (syukur atas kendaraan/fasilitas).</p></details>
+<details><summary>Sebutkan 7 huruf tafkhim (isti‘la)!</summary><p>خ ص ض غ ط ق ظ — <i>khuṣṣa ḍagṭin qiẓ</i>.</p></details>
+<details><summary>Siapa penerima Taurat, Zabur, Injil, dan Al-Qur’an?</summary><p>Musa a.s., Dawud a.s., Isa a.s., dan Muhammad saw. Suhuf: Ibrahim a.s. dan Musa a.s.</p></details>
+<details><summary>Apa arti “lakum dīnukum wa liya dīn”?</summary><p>Untukmu agamamu, untukku agamaku — prinsip toleransi tanpa mencampuradukkan akidah.</p></details>
+<details><summary>Sebutkan 3 tanda munafik dalam hadis!</summary><p>Berbohong saat bicara, mengingkari janji, berkhianat saat dipercaya.</p></details>
+<details><summary>Tiga jenis amanah?</summary><p>Kepada Allah, kepada sesama manusia, dan kepada diri sendiri.</p></details>
+<details><summary>Berapa rakaat, berdiri, dan rukuk salat gerhana?</summary><p>2 rakaat; tiap rakaat 2 kali berdiri (Fatihah+surah) dan 2 kali rukuk.</p></details>
+<details><summary>Apa hukum salat jenazah dan berapa takbirnya?</summary><p>Fardu kifayah; 4 takbir (Fatihah → selawat → doa jenazah → doa penutup) lalu salam.</p></details>
+<details><summary>Perbedaan doa jenazah laki-laki dan perempuan?</summary><p>Kata ganti: <i>lahū / warḥamhu / ‘āfihi / ‘anhu</i> → <i>lahā / warḥamhā / ‘āfihā / ‘anhā</i>.</p></details>
+</div>
+
+<h3 class="reveal">Checklist belajar</h3>
+<div class="card chk reveal">
+<div class="prog"><i id="bar"></i></div><p id="pt" style="margin:0 0 8px;font-weight:700;color:var(--em)">0 dari 8 selesai</p>
+<label><input type="checkbox"> Bisa membaca &amp; menjelaskan 3 ayat Bab 1</label>
+<label><input type="checkbox"> Paham tafkhim vs tarqiq</label>
+<label><input type="checkbox"> Hafal nama kitab &amp; rasul penerimanya</label>
+<label><input type="checkbox"> Bisa menjelaskan toleransi</label>
+<label><input type="checkbox"> Bisa membedakan amanah &amp; jujur beserta contohnya</label>
+<label><input type="checkbox"> Hafal tata cara salat gerhana</label>
+<label><input type="checkbox"> Hafal niat &amp; doa istiska</label>
+<label><input type="checkbox"> Hafal niat, takbir, dan doa salat jenazah</label>
+</div>
+</section>
+</main>
+<footer>✦ Semoga ilmu yang dipelajari bermanfaat dan berkah. Aamiin. ✦<br>Untuk bacaan &amp; praktik salat, cocokkan juga dengan guru dan buku PAI.</footer>
+
+<script>
+(function(){
+try{
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.08});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+}catch(e){document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in')})}
+var cs=document.querySelectorAll('.chk input');
+cs.forEach(function(c){c.addEventListener('change',function(){
+var n=document.querySelectorAll('.chk input:checked').length;
+document.getElementById('bar').style.width=(n/cs.length*100)+'%';
+document.getElementById('pt').textContent=n+' dari '+cs.length+' selesai'+(n===cs.length?' 🎉 Siap ujian!':'');
+})});
+setTimeout(function(){var i=document.getElementById('intro');if(i)i.style.display='none'},5700);
+})();
+</script>
+</body>
+</html>
